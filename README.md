@@ -28,6 +28,10 @@ Open the URL Vite prints, create an account and log a workout.
 
 The anon key is designed to be public. Your data is protected by the row-level security policies in `schema.sql`, which make sure each user can only read and write their own rows.
 
+### Automatic deploys
+
+This repository is connected to Vercel: every push to `main` deploys to https://gymlog-livid.vercel.app within a minute. The Supabase settings live in Vercel → Project → Settings → Environment Variables.
+
 ## 4. Install on Android
 
 Open the deployed URL in Chrome, then use **⋮ → Add to Home screen / Install app**.
